@@ -1,0 +1,27 @@
+{
+  "name": "prueba-des-db-(2)",
+  "version": "1.0.0",
+  "description": "REST API, data migration from Excel to MySQL and MongoDB.",
+  "main": "migration.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mk1-mid/Prueba-des-db.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mk1-mid/Prueba-des-db/issues"
+  },
+  "homepage": "https://github.com/Mk1-mid/Prueba-des-db#readme",
+  "dependencies": {
+    "mongodb": "^7.1.0",
+    "mysql2": "^3.18.2"
+  }
+}
